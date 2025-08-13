@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Direito Militar — Daniel Osório — Direito Militar e Administrativo</title>
+  <meta name="description" content="Página especializada em Direito Militar do Daniel Osório — Direito Militar e Administrativo. Consultas, impugnações, licenças, abate aos QP, processos disciplinares e contencioso administrativo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--brand:#0ea5e9;--brand-dark:#0284c7}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+  </style>
+  <script>
+    // FAQ & passos toggles
+    function toggle(el){const c=document.getElementById(el); if(!c) return; c.classList.toggle('hidden');}
+    // Gera email de triagem sem backend
+    function gerarEmail(event){
+      event.preventDefault();
+      const nome = document.getElementById('i-nome').value.trim();
+      const email = document.getElementById('i-email').value.trim();
+      const tel = document.getElementById('i-tel').value.trim();
+      const tema = document.getElementById('i-tema').value;
+      const msg = document.getElementById('i-msg').value.trim();
+      const consent = document.getElementById('i-consent').checked;
+      if(!consent){alert('Para enviar, aceite a informação de proteção de dados.');return;}
+      const assunto = encodeURIComponent("Triagem Direito Militar — " + tema + (nome? (" — " + nome):""));
+      const corpo = encodeURIComponent(
+        `Nome: ${nome}\nEmail: ${email}\nTelefone: ${tel}\nTema: ${tema}\n\nDescrição: \n${msg}\n\n(Consentimento RGPD prestado)`
+      );
+      // Substituir pelo email do escritório
+      const destinatario = 'contacto@[INSERIR-DOMÍNIO].pt';
+      window.location.href = `mailto:${destinatario}?subject=${assunto}&body=${corpo}`;
+    }
+  </script>
+  
+  <!-- Schema.org para SEO local/legal -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Daniel Osório — Direito Militar e Administrativo — Direito Militar",
+    "areaServed": "Portugal",
+    "url": "https://danielosorio-adv.github.io/direito-militar/",
+    "address": {"@type": "PostalAddress", "addressCountry": "PT"},
+    "telephone": "+351 [número]",
+    "legalName": "Daniel Osório — Direito Militar e Administrativo",
+    "sameAs": ["https://www.linkedin.com/in/danielosorio-adv/"],
+    "knowsAbout": ["EMFAR","RDM","CPA","CPTA","Licenças especiais","Abate aos QP","Processos disciplinares","Procedimentos cautelares"]
+  }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <!-- Barra topo -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="font-semibold">Daniel Osório — Direito Militar e Administrativo</div>
+      <nav class="space-x-4 text-sm">
+        <a href="#servicos" class="hover:underline">Áreas</a>
+        <a href="#comuns" class="hover:underline">Aspetos comuns</a>
+        <a href="#triagem" class="hover:underline">Triagem gratuita</a>
+        <a href="#faq" class="hover:underline">FAQ</a>
+        <a href="#contactos" class="inline-flex items-center px-3 py-1.5 rounded-full bg-[color:var(--brand)] text-white">Contactar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-sky-50 to-white border-b">
+    <div class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h1 class="text-3xl md:text-4xl font-bold leading-tight">Direito Militar
+          <span class="text-[color:var(--brand-dark)]">— defesa técnica, célere e estratégica</span></h1>
+        <p class="mt-4 text-slate-700">Acompanhamos militares e ex-militares em procedimentos administrativos e contenciosos: licenças especiais, inatividade temporária, processos disciplinares, abate aos QP, indemnizações, concursos e avaliação.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#triagem" class="px-5 py-3 rounded-xl bg-[color:var(--brand)] text-white font-semibold">Iniciar triagem gratuita</a>
+          <a href="https://wa.me/351[INSERIR-TELEMOVEL]?text=Gostava%20de%20marcar%20consulta" class="px-5 py-3 rounded-xl border">WhatsApp</a>
+        </div>
+        <p class="mt-3 text-xs text-slate-500">* Triagem gratuita não substitui consulta jurídica. Poderá ser proposta consulta remunerada se o caso o justificar.</p>
+      </div>
+      <div class="bg-white rounded-2xl shadow p-6 border">
+        <h2 class="font-semibold">Cenários que tratamos:</h2>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li>• Licenças especiais (ex.: participação cívica/política) e parentalidade</li>
+          <li>• Inatividade temporária, colocações e mobilidade</li>
+          <li>• Procedimentos disciplinares e recursos</li>
+          <li>• Abate aos QP e impugnação de indemnizações</li>
+          <li>• Concursos, avaliações e carreiras</li>
+          <li>• Providências cautelares e impugnações (CPTA)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="max-w-6xl mx-auto px-4 py-12">
+    <h2 class="text-2xl font-bold">Áreas de intervenção</h2>
+    <div class="mt-6 grid md:grid-cols-3 gap-6">
+      <article class="bg-white border rounded-2xl p-6 shadow-sm">
+        <h3 class="font-semibold">Licenças & Situações</h3>
+        <p class="text-sm mt-2">Licenças especiais, parental, inatividade temporária, acumulação de funções, compatibilidades.</p>
+      </article>
+      <article class="bg-white border rounded-2xl p-6 shadow-sm">
+        <h3 class="font-semibold">Disciplina & Avaliação</h3>
+        <p class="text-sm mt-2">RDM, EMFAR, defesa em processo disciplinar, avaliação de desempenho e recursos hierárquicos.</p>
+      </article>
+      <article class="bg-white border rounded-2xl p-6 shadow-sm">
+        <h3 class="font-semibold">Contencioso Administrativo</h3>
+        <p class="text-sm mt-2">CPTA: impugnações, anulação de atos, providências cautelares, tutela da confiança e proporcionalidade.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Aspetos comuns -->
+  <section id="comuns" class="bg-white/60 border-y">
+    <div class="max-w-6xl mx-auto px-4 py-12">
+      <h2 class="text-2xl font-bold">Aspetos comuns que analisamos logo à partida</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <div class="bg-white border rounded-2xl p-6">
+          <ol class="list-decimal pl-5 space-y-2 text-sm">
+            <li>Competência do autor do ato (legalidade orgânica)</li>
+            <li>Fundamentação e comunicação (arts. 152.º e segs. CPA)</li>
+            <li>Prazos, audiência prévia e contraditório</li>
+            <li>Erro nos pressupostos e desvio de poder</li>
+            <li>Princípios: proporcionalidade, igualdade, tutela da confiança</li>
+          </ol>
+        </div>
+        <div class="bg-white border rounded-2xl p-6">
+          <button class="w-full text-left font-semibold" onclick="toggle('passos')">Como decorre a atuação — ver passos ▾</button>
+          <div id="passos" class="mt-3 hidden text-sm space-y-2">
+            <p><strong>1) Triagem</strong> — identificação do ato e prazos (caducidade/impugnação).</p>
+            <p><strong>2) Estratégia</strong> — via graciosa (reclamação/recurso) e/ou contenciosa.</p>
+            <p><strong>3) Provas</strong> — seleção de documentos e testemunhas; pedido do PA.</p>
+            <p><strong>4) Ação</strong> — peças processuais, medidas cautelares e negociação.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Triagem gratuita (formulário sem backend) -->
+  <section id="triagem" class="max-w-6xl mx-auto px-4 py-12">
+    <div class="grid md:grid-cols-2 gap-8 items-start">
+      <div>
+        <h2 class="text-2xl font-bold">Triagem gratuita</h2>
+        <p class="mt-2 text-sm text-slate-700">Preencha o formulário para receber um primeiro enquadramento. Sem custos e sem compromisso. Não recolhemos dados no servidor: o seu pedido abre o programa de email com a informação que indicar.</p>
+        <form class="mt-6 space-y-4" onsubmit="gerarEmail(event)">
+          <div>
+            <label class="text-sm">Nome</label>
+            <input id="i-nome" type="text" class="mt-1 w-full rounded-xl border p-3" placeholder="Ex.: Sargento João Silva" required />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="text-sm">Email</label>
+              <input id="i-email" type="email" class="mt-1 w-full rounded-xl border p-3" placeholder="exemplo@dominio.pt" required />
+            </div>
+            <div>
+              <label class="text-sm">Telefone (opcional)</label>
+              <input id="i-tel" type="tel" class="mt-1 w-full rounded-xl border p-3" placeholder="9xx xxx xxx" />
+            </div>
+          </div>
+          <div>
+            <label class="text-sm">Tema</label>
+            <select id="i-tema" class="mt-1 w-full rounded-xl border p-3">
+              <option>Licença especial / inatividade</option>
+              <option>Processo disciplinar</option>
+              <option>Abate aos QP / indemnização</option>
+              <option>Avaliação / concurso</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-sm">Explique o que aconteceu</label>
+            <textarea id="i-msg" rows="5" class="mt-1 w-full rounded-xl border p-3" placeholder="Datas, decisões, notificações, prazos, entidades intervenientes..." required></textarea>
+          </div>
+          <div class="flex items-start gap-3 text-sm">
+            <input id="i-consent" type="checkbox" class="mt-1" />
+            <label for="i-consent">Li a <a href="#rgpd" class="underline">nota de proteção de dados</a> e consinto o tratamento dos dados para resposta ao meu pedido.</label>
+          </div>
+          <button class="px-5 py-3 rounded-xl bg-[color:var(--brand)] text-white font-semibold">Gerar email</button>
+          <p class="text-xs text-slate-500">Se preferir, escreva-nos diretamente: <a class="underline" href="mailto:contacto@[INSERIR-DOMÍNIO].pt">contacto@[INSERIR-DOMÍNIO].pt</a> ou WhatsApp.</p>
+        </form>
+      </div>
+      <aside class="bg-white border rounded-2xl p-6 shadow-sm">
+        <h3 class="font-semibold">Agendamento online (opcional)</h3>
+        <p class="text-sm text-slate-700">Se já pretende consulta, pode marcar em <a class="underline" href="#">Calendly</a> (versão gratuita) — basta colar aqui o seu widget quando tiver conta.</p>
+        <div class="mt-4 border rounded-xl p-4 text-sm text-slate-600">[Embed Calendly aqui, quando disponível]</div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white/60 border-y">
+    <div class="max-w-6xl mx-auto px-4 py-12">
+      <h2 class="text-2xl font-bold">Perguntas frequentes</h2>
+      <div class="mt-6 space-y-3">
+        <details class="bg-white border rounded-xl p-4">
+          <summary class="font-semibold cursor-pointer">A triagem é realmente gratuita?</summary>
+          <p class="mt-2 text-sm text-slate-700">Sim. Serve apenas para aferir viabilidade, urgência e via processual. Caso seja necessária análise aprofundada, será proposta consulta paga, previamente orçamentada.</p>
+        </details>
+        <details class="bg-white border rounded-xl p-4">
+          <summary class="font-semibold cursor-pointer">Quais os prazos típicos no contencioso administrativo?</summary>
+          <p class="mt-2 text-sm text-slate-700">Variam consoante o ato e via escolhida (reclamação, recurso hierárquico, impugnação, providência cautelar). A perda de prazo pode inviabilizar a defesa; traga sempre as notificações e datas exatas.</p>
+        </details>
+        <details class="bg-white border rounded-xl p-4">
+          <summary class="font-semibold cursor-pointer">Tratam apenas de militares no ativo?</summary>
+          <p class="mt-2 text-sm text-slate-700">Acompanhamos também ex-militares e candidatos afetados por decisões administrativas, incluindo matérias de indemnização e concursos.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contactos & RGPD -->
+  <section id="contactos" class="max-w-6xl mx-auto px-4 py-12">
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="md:col-span-2">
+        <h2 class="text-2xl font-bold">Contactos</h2>
+        <p class="mt-2 text-sm">Email: <a class="underline" href="mailto:contacto@[INSERIR-DOMÍNIO].pt">contacto@[INSERIR-DOMÍNIO].pt</a> · WhatsApp: <a class="underline" href="https://wa.me/351[telemovel]">+351 [INSERIR TELEMÓVEL]</a></p>
+        <p class="text-sm">Morada: [INSERIR MORADA], [INSERIR CÓDIGO‑POSTAL] — [INSERIR CIDADE]</p>
+      </div>
+      <div id="rgpd" class="bg-white border rounded-2xl p-6 shadow-sm text-sm">
+        <h3 class="font-semibold">Proteção de dados</h3>
+        <p class="mt-2">O responsável pelo tratamento é <em>Daniel Osório — Direito Militar e Administrativo</em>. Os dados fornecidos destinam-se apenas à resposta ao seu pedido e não são armazenados no servidor deste site. Poderão ser conservados em caixa de correio eletrónico por prazo adequado à tramitação do assunto. Tem direito de acesso, retificação e oposição. Para o efeito, contacte <a class="underline" href="mailto:privacidade@[INSERIR-DOMÍNIO].pt">privacidade@exemplo.pt</a>.</p>
+      </div>
+    </div>
+    <p class="mt-8 text-xs text-slate-500">© <span id="ano"></span> Daniel Osório — Direito Militar e Administrativo. Todos os direitos reservados.</p>
+  </section>
+
+  <script>document.getElementById('ano').textContent = new Date().getFullYear()</script>
+</body>
+</html>
